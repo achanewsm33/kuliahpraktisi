@@ -1,0 +1,20 @@
+{
+  "name": "kuliahpraktisi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/achanewsm33/kuliahpraktisi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/achanewsm33/kuliahpraktisi/issues"
+  },
+  "homepage": "https://github.com/achanewsm33/kuliahpraktisi#readme"
+}
